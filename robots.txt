@@ -1,0 +1,26 @@
+# AI training, AI answers and assistant fetchers that honor robots.txt.
+User-agent: __usage_ai-training
+User-agent: AI2Bot
+User-agent: Amazonbot
+User-agent: Applebot-Extended
+User-agent: Bytespider
+User-agent: CCBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: DuckAssistBot
+User-agent: Google-Extended
+User-agent: GPTBot
+User-agent: meta-externalagent
+User-agent: MistralAI-Index
+User-agent: MistralAI-Training
+User-agent: MistralAI-User
+User-agent: OAI-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Disallow: /
+
+# Keep ordinary search indexing and link previews available.
+User-agent: *
+Allow: /
